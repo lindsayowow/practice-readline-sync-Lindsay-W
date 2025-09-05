@@ -1,0 +1,16 @@
+const readline = require('readline-sync');
+let name = readline.question("Hello! What is your name? ");
+console.log("Hello " + name + "!");
+console.log("This is your quiz on Values, Data Types, and Operations.  Please proceed below to answer the 5 questions.");
+let primitive = readline.question("Question 1.  What types of variables are the following:  String, number, Boolean, null, undefined, BigInt, Symbol?  ");
+let commands = readline.question("Question 2.  What are the 3 commands that can be used to declare variables?  ");
+let number = readline.questionInt("Question 3:  How many functions are there to convert a string into a number value?  ");
+let complex = readline.question("Question 4:  Name the 2 complex data types.  ");
+let camel = readline.question("Question 5:  What is the name of the convention that is used to create variable names?  ");
+console.log("Here is the confirmation of your answers:");
+console.log("Answer 1:  " + primitive);
+console.log("Answer 2:  " + commands);
+console.log("Answer 3:  " + number);
+console.log("Answer 4:  " + complex);
+console.log("Answer 5:  " + camel);
+console.log("Thank you for completing the quiz, " + name + "!");
